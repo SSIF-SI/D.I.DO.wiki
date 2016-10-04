@@ -2,7 +2,7 @@
 
 DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabelle.
 
-## Ricerche sui vari documenti master e loro componenti
+## Tabelle per le ricerche sui vari documenti master e loro componenti
 
 * **master_documents**
     * _id_md_: l'id univoco del documento master
@@ -31,7 +31,7 @@ DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabe
     * _key_: il nome della chiave associata al documento componente (valore del nodo input sotto il nodo document del modello xml) 
     * _value_: il valore associato alla chiave
 
-## Gestione firme e firmatari
+## Tabelle per la gestione delle firme e dei firmatari
 
 * **fixed_signers**
     * _id_fs_: l'id univoco del firmatario con ruolo fisso

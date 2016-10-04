@@ -1,0 +1,1 @@
+Tutti i documenti sono memorizzati su un repository FTP

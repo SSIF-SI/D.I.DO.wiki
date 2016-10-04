@@ -35,14 +35,14 @@ DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabe
 
 * **fixed_signers**
     * _id_fs_: l'id univoco del firmatario con ruolo fisso
-    * _sigla_: la sigla del ruolo del firmatario ( = attrinuto "role" del nodo `<signature>` del modello xml)
+    * _sigla_: la sigla del ruolo del firmatario ( = attributo "role" del nodo `<signature>` del modello xml)
     * _descrizione_: la descrizione del ruolo del firmatario
     * _email_: l'indirizzo email isti del firmatario
     * _pkey_: la chiave pubblica associata alla firma digitale
 
 * **variable_signers_roles**
     * _id_vsr_: l'id univoco del ruolo del firmatario variabile
-    * _sigla_: la sigla del ruolo del firmatario variabile ( = attrinuto "role" del nodo `<signature>` del modello xml)
+    * _sigla_: la sigla del ruolo del firmatario variabile ( = attributo "role" del nodo `<signature>` del modello xml)
     * _descrizione_: la descrizione del ruolo del firmatario variabile
 
 * **variable_signers**

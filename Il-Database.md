@@ -6,7 +6,7 @@ DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabe
 
 * **master_documents**
     * _id_md_: l'id univoco del documento master
-    * _nome_: il nome del documento (= attributo "name" di masterdocument del modello xml)
+    * _nome_: il nome del documento (= attributo "name" del nodo `<masterdocument>` del modello xml)
     * _type_: il tipo di documento master (se definito tra i tipi del modello xml)
     * _xml_: il modello xml (con path relativa) che mi definisce la struttura del documento master
     * _ftp_folder_: il path relativo della cartella contenente il documento master salvata nel repository FTP
@@ -15,34 +15,34 @@ DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabe
 * **master_documents_data**
     * _id_: l'id della coppia chiave valore associata al documento master
     * _id_md_: l'id univoco del documento master
-    * _key_: il nome della chiave associata al documento master (valore del nodo input sotto il nodo masterdocument del modello xml) 
+    * _key_: il nome della chiave associata al documento master (valore del nodo `<input>` sotto il nodo `<masterdocument>` del modello xml) 
     * _value_: il valore associato alla chiave
 
 * **documents**
     * _id_doc_: l'id univoco del documento componente
     * _id_md_: l'id univoco del documento master
-    * _nome_: il nome del documento (= attributo "name" di document del modello xml)
+    * _nome_: il nome del documento (= attributo "name" del nodo `<document>` del modello xml)
     * _closed_: un valore booleano che mi indica se il documento è completo e firmato oppure no
     * _file_name_: il nome reale del file salvato nel repository FTP
 
 * **documents_data**
     * _id_docdata_: l'id della coppia chiave valore associata al documento componente
     * _id_doc_: l'id univoco del documento componente
-    * _key_: il nome della chiave associata al documento componente (valore del nodo input sotto il nodo document del modello xml) 
+    * _key_: il nome della chiave associata al documento componente (valore del nodo `<input>` sotto il nodo `<document>` del modello xml) 
     * _value_: il valore associato alla chiave
 
 ## Tabelle per la gestione delle firme e dei firmatari
 
 * **fixed_signers**
     * _id_fs_: l'id univoco del firmatario con ruolo fisso
-    * _sigla_: la sigla del ruolo del firmatario ( = attrinuto "role" del nodo signature del modello xml)
+    * _sigla_: la sigla del ruolo del firmatario ( = attrinuto "role" del nodo `<signature>` del modello xml)
     * _descrizione_: la descrizione del ruolo del firmatario
     * _email_: l'indirizzo email isti del firmatario
     * _pkey_: la chiave pubblica associata alla firma digitale
 
 * **variable_signers_roles**
     * _id_vsr_: l'id univoco del ruolo del firmatario variabile
-    * _sigla_: la sigla del ruolo del firmatario variabile ( = attrinuto "role" del nodo signature del modello xml)
+    * _sigla_: la sigla del ruolo del firmatario variabile ( = attrinuto "role" del nodo `<signature>` del modello xml)
     * _descrizione_: la descrizione del ruolo del firmatario variabile
 
 * **variable_signers**

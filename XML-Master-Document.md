@@ -16,6 +16,8 @@ Le regole definite permettono la produzione di XML interpretabili da D.I.DO.
 
 La prima riga del documento lo identifica come un documento XML e ne specifica la versione e la codifica che è "UTF-8".
 
+#  Definizione Master Document
+
  `<masterDocument name="acquisto">` ...  `</masterDocument>` 
 
 Definisce l'elemento di massimo livello che è masterDocument e il suo nome, che in questo esempio è acquisto. Il nome utilizzato da un indicazione sull'attività che si vuole modellare.
@@ -28,6 +30,15 @@ Definisce l'elemento di massimo livello che è masterDocument e il suo nome, che
 
 Definisce una lista di input da associare al Master Document. Vengono utilizzati per discriminare i differenti master document che vengono creati. Possono avere un attributo type che definisce il tipo del valore atteso.
 
+* `	<types>`
+* 		`<type>fattura di entrata</type>`
+* 		`<type>nota di debito</type>`
+* 	`</types>`
+
+Definisce il nome di differenti tipi Master Document, nel caso che un unica attività esistano tipologie di documenti differenti.
+
+# Struttura Master Document
+
 * ` <list>`
 *  `<document ...>`
 *  `...`
@@ -38,6 +49,8 @@ Definisce una lista di input da associare al Master Document. Vengono utilizzati
 Sempre all'interno del 'masterDocument' viene definita la lista dei documenti dai quali è composto il Master Document. 
 _Attenzione: l'ordine d'inserimento dei documenti è importante per la definizione del flusso_
 
+# Definizione Documenti
+
 `<document name="proposta ordine" minOccur="1" maxOccur"1"/>`
 
 I documenti all'interno alla lista hanno diversi attributi.
@@ -47,11 +60,24 @@ Gli attributi obbligatori:
 opzionale:
 - maxOccur=  il numero massimo dei documenti accettati.
 
-_Attenzione: Se minOccur >=1 l'inserimento del documento è bloccante, non è possibile l'inserimento di documenti differenti finché non è raggiunto il numero necessario._
+_Attenzione: Se minOccur >="1" l'inserimento del documento è bloccante, non è possibile l'inserimento di documenti differenti finché non è raggiunto il numero necessario. Se minOccur="0" allora il documento è opzionale_
 
-<document load="proposta ordine.xml" />
+`<document load="proposta ordine.xml" />`
 
 L'attributo "load=" permette di utilizzare un documento XML esterno per la definizione di un documento. Utile nel caso di documenti condivisi tra più Master Document.
+
+`<document name="proveddimento individuazione contraente" onlyIfExist="curriculum"/>`
+
+L'attributo "onlyIfExist=" richiede il documento se e solo se è già presente il documento specificato.
+
+`		<document name="nota di debito" minOccur="1" maxOccur="1"`
+			`onlyIfType="nota di debito">`
+
+L'attributo "onlyIfType=" richiede il documento se e solo se il Master Document è del tipo specificato. Nota che il tipo deve essere stato già associato al Master Document nella sua definizione.
+
+`<document md="provvedimento di utilizzo fondi" key="id_md" minOccur="0" maxOccur="1"/>`
+
+L'attributo md="provvedimento di utilizzo fondi" indica che il documento appartiene ad un Master Document documento esterno e la "key=" ("linkTo=") è la chiave a utilizzata per associarlo.
 
 * `<inputs>`
 * `<input type="data">data</input>`

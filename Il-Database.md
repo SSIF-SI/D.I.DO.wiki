@@ -1,6 +1,6 @@
 # DidoDB
 
-DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabelle.
+DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabelle e viste.
 
 ## Tabelle per le ricerche sui vari documenti master e loro componenti
 
@@ -31,13 +31,13 @@ DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabe
     * _key_: il nome della chiave associata al documento componente (valore del nodo `<input>` sotto il nodo `<document>` del modello xml) 
     * _value_: il valore associato alla chiave
 
-## Tabelle per la gestione delle firme e dei firmatari
+## Tabelle e viste per la gestione delle firme e dei firmatari
 
 * **fixed_signers**
-    * _id_fs_: l'id univoco del firmatario con ruolo fisso
-    * _sigla_: la sigla del ruolo del firmatario ( = attributo "role" del nodo `<signature>` del modello xml)
-    * _descrizione_: la descrizione del ruolo del firmatario
-    * _email_: l'indirizzo email isti del firmatario
+    * _id_fs_: l'id univoco del firmatario fisso
+    * _sigla_: la sigla del ruolo del firmatario fisso ( = attributo "role" del nodo `<signature>` del modello xml)
+    * _descrizione_: la descrizione del ruolo del firmatario fisso
+    * _email_: l'indirizzo email isti del firmatario fisso
     * _pkey_: la chiave pubblica associata alla firma digitale
 
 * **variable_signers_roles**
@@ -49,4 +49,10 @@ DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabe
     * _id_vs_: l'id univoco del firmatario variabile, cioé definito in ogni documento master
     * _id_vsr_: l'id univoco del ruolo del firmatario variabile
     * _email_: l'indirizzo email isti del firmatario variabile
+    * _pkey_: la chiave pubblica associata alla firma digitale
+
+* **signers_view**
+    * _sigla_: la sigla del ruolo del firmatario (sia esso fisso o variabile)
+    * _descrizione_: la descrizione del ruolo del firmatario
+    * _email_: l'indirizzo email isti del firmatario
     * _pkey_: la chiave pubblica associata alla firma digitale

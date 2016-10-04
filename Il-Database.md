@@ -2,7 +2,7 @@
 
 DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabelle.
 
-Un gruppo di tabelle serve per gestire le ricerche sui vari documenti master e loro componenti:
+## Ricerche sui vari documenti master e loro componenti
 
 * **master_documents**
     * _id_md_: l'id univoco del documento master
@@ -26,7 +26,22 @@ Un gruppo di tabelle serve per gestire le ricerche sui vari documenti master e l
     * _file_name_: il nome reale del file salvato nel repository FTP
 
 * **documents_data**
-    * _id_: l'id della coppia chiave valore associata al documento componente
-    * _id_md_: l'id univoco del documento master
+    * _id_docdata_: l'id della coppia chiave valore associata al documento componente
+    * _id_doc_: l'id univoco del documento componente
     * _key_: il nome della chiave associata al documento componente (valore del nodo input sotto il nodo document del modello xml) 
     * _value_: il valore associato alla chiave
+
+## Gestione firme e firmatari
+
+* **fixed_signers**
+    * _id_fs_: l'id univoco del firmatario con ruolo fisso
+    * _sigla_: la sigla del ruolo del firmatario ( = attrinuto "role" del nodo signature del modello xml)
+    * _descrizione_: la descrizione del ruolo del firmatario
+    * _email_: l'indirizzo email isti del firmatario
+    * _pkey_: la chiave pubblica associata alla firma digitale
+
+* **variable_signers_roles**
+    * _id_vrs_: l'id univoco del firmatario variabile, cioé definito in ogni documento master
+    * _sigla_: la sigla del ruolo del firmatario variabile ( = attrinuto "role" del nodo signature del modello xml)
+    * _descrizione_: la descrizione del ruolo del firmatario variabile
+

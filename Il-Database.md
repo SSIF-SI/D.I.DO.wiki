@@ -12,11 +12,15 @@ DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabe
     * _ftp_folder_: il path relativo della cartella contenente il Master Document salvata nel repository FTP
     * _closed_: un valore booleano che mi indica se il Master Document è completo e corretto oppure no
 
+Nella tabella master_documents vegono mappate le cartelle del Repository FTP contenenti i documenti che compongono il Master Document.
+
 * **master_documents_data**
     * _id_: l'id della coppia chiave valore associata al Master Document
     * _id_md_: l'id univoco del Master Document
     * _key_: il nome della chiave associata al Master Document (valore del nodo `<input>` sotto il nodo `<masterDocument>` del modello xml) 
     * _value_: il valore associato alla chiave
+
+Nella tabella master_documents_data vegono memorizzati tutti gli inputs associati al Master Document.
 
 * **documents**
     * _id_doc_: l'id univoco del documento componente
@@ -25,11 +29,15 @@ DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabe
     * _closed_: un valore booleano che mi indica se il documento è completo e firmato oppure no
     * _file_name_: il nome reale del file salvato nel repository FTP
 
+Nella tabella documents vegono mappati i documenti pdf archiviati nel Repository FTP che compongono il Master Document.
+
 * **documents_data**
     * _id_docdata_: l'id della coppia chiave valore associata al documento componente
     * _id_doc_: l'id univoco del documento componente
     * _key_: il nome della chiave associata al documento componente (valore del nodo `<input>` sotto il nodo `<document>` del modello xml) 
     * _value_: il valore associato alla chiave
+
+Nella tabella documents_data vegono memorizzati tutti gli inputs associati al documento.
 
 ## Tabelle e viste per la gestione delle firme e dei firmatari
 

@@ -20,7 +20,7 @@ Nella tabella master_documents vegono mappate le cartelle del Repository FTP con
     * _key_: il nome della chiave associata al Master Document (valore del nodo `<input>` sotto il nodo `<masterDocument>` del modello xml) 
     * _value_: il valore associato alla chiave
 
-Nella tabella master_documents_data vegono memorizzati tutti gli inputs associati al Master Document.
+Nella tabella master_documents_data vegono memorizzati tutti gli [inputs](https://github.com/liparig/D.I.DO/wiki/XML-Master-Document#inputs-associati) associati al Master Document.
 
 * **documents**
     * _id_doc_: l'id univoco del documento componente

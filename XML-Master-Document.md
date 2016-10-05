@@ -48,7 +48,7 @@ Definisce una lista di input da associare al Master Document. Vengono utilizzati
 * `"from"`: definisce la sorgente del valore di input. Se presente è accompagnata dai seguenti attributi;
     * `"key"`: definisce la chiave da cui leggere il valore dell'input;
     * `"join`: definisce il carattere con cui legare i vari parametri di key, separati dal carattere pipe (|).<br/>
-    Esempio: `<input from="geco" key="nome|cognome" join=" ">`
+    Esempio: `<input from="xxxx" key="nome|cognome" join=" ">`
 * `"type"`: definisce il tipo del valore atteso;
 * `"mandatory"`: indica se l'input è obbligatorio oppure no;
 
@@ -146,14 +146,14 @@ Nel caso il documento necessiti di firme digitali possono essere definiti uno o 
 
 _Attenzione: I controlli sulle firme, nel caso di documenti bloccanti, se negativi non permetteranno il procedere dell'attività._
 
-Le singole firme sono definite all'interso del nodo `<signatures>` e vengono lette TOP-DOWN. Il sistema si blocca alla prima firma obbligatoria mancante.
+Le singole firme sono definite all'interno del nodo `<signatures>` e vengono lette TOP-DOWN. Il sistema si blocca alla prima firma obbligatoria mancante.
 
 ## Attributi associati a `<signature>`
 
 ### "role"
 L'attributo "role" definisce il ruolo del firmatario. Ogni firma è associata ad esso e richiesta seguendo l'ordine indicato.
 
-I ruoli possono essere fissi o variabili. I firmatari variabili vengono dati come input, richiesti per ruolo, alla creazione del Master Document. I firmatari fissi sono condivisi da tutti i master document.
+I ruoli possono essere fissi o variabili. Alla creazione del Master Document i firmatari variabili vengono dati come input richiesti per ruolo. I firmatari fissi sono condivisi da tutti i master document.
 
 Il ruolo dei firmatari viene specificato utilizzando delle sigle definite nel sistema, nell'esempio: "TF" (titolare fondi), "DIR" (direttore). Questo permette al sistema di riuscire ha effettuare un controllo di coerenza tra le firme sul documento caricato e quelle presenti nel sistema, così da poter segnalare eventuali errori.
 

@@ -37,8 +37,10 @@ Il nome utilizzato dà un'indicazione sull'attività che si vuole modellare.
 
 ```
 <inputs>
-    <input>Richiedente</input>
-    <input type="data">data</input>
+    <input mandatory="0">descrittivo documento</input>
+    <input>richiedente</input>
+    <input type="data" mandatory="0">data</input>
+    <input>descrittivo</input>
     <input>...</input>
 </inputs>
 ```
@@ -50,7 +52,7 @@ Definisce una lista di input da associare al Master Document. Vengono utilizzati
     * `"join"`: definisce il carattere con cui legare i vari parametri di key, separati dal carattere pipe (|).<br/>
     Esempio: `<input from="xxxx" key="nome|cognome" join=" ">`
 * `"type"`: definisce il tipo del valore atteso;
-* `"mandatory"`: indica se l'input è obbligatorio oppure no;
+* `"mandatory"`: gli inputs sono di default obbligatori, tuttavia impostando il valore "mandatory" a 0 diventano facoltativi.
 
 ## Tipi di Master Document
 
@@ -128,6 +130,7 @@ All'interno del singolo documento possono essere inseriti ulteriori input da ass
     ...
 </document>
 ````
+Hanno gli stessi attributi degli inputs di master document, ecceetto l'attriguto "from"
 
 ## Firme
 

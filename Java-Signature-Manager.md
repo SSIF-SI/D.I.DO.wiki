@@ -19,4 +19,4 @@ L'applicazione D.I.DO. per il controllo delle firme digitali di un documento PDF
 [publicKey] => 9a6a1f751a8e7eb785b470a024b694f40178789e74dffb6f65f...
 ```
 
-L'applicazione D.I.DO. attualmente estrae solo la `publicKey` per effettuare i controlli necessari, incrociandola con i dati sul database e sul master_document_data
+L'applicazione D.I.DO. attualmente estrae solo la `publicKey` per effettuare i controlli necessari, incrociandola con i dati presenti nel database.

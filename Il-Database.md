@@ -37,7 +37,7 @@ Nella tabella documents vegono mappati i documenti pdf archiviati nel [Repositor
     * _key_: il nome della chiave associata al documento componente (valore del nodo `<input>` sotto il nodo `<document>` del modello xml) 
     * _value_: il valore associato alla chiave
 
-Nella tabella documents_data vegono memorizzati tutti gli inputs associati al documento.
+Nella tabella documents_data vegono memorizzati tutti gli [inputs](https://github.com/liparig/D.I.DO/wiki/XML-Master-Document#inputs-associati-1) associati al documento.
 
 ## Tabelle e viste per la gestione delle firme e dei firmatari
 

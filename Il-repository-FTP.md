@@ -17,9 +17,9 @@ Ad esempio, una missione di Febbraio 2016 sarà archiviata come segue:
 ![](http://icons.veryicon.com/24/Folder/Folder%201/Folder%20Blank.png) `missioni`<br/>
 `+-`![](http://icons.veryicon.com/24/Folder/Folder%201/Folder%20Blank.png) `2016-02`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](http://icons.veryicon.com/24/Folder/Folder%201/Folder%20Blank.png) ```missione_12```<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](http://icons.veryicon.com/png/System/Pixelophilia/pdf.png) `proposta_ordine_666`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](http://icons.veryicon.com/png/System/Pixelophilia/pdf.png) `richiesta_di_anticipo_692`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](http://icons.veryicon.com/png/System/Pixelophilia/pdf.png) `autodichiarazione_701`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](http://icons.veryicon.com/png/System/Pixelophilia/pdf.png) `proposta_ordine_666.pdf`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](http://icons.veryicon.com/png/System/Pixelophilia/pdf.png) `richiesta_di_anticipo_692.pdf`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](http://icons.veryicon.com/png/System/Pixelophilia/pdf.png) `autodichiarazione_701.pdf`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`...<br/>
 
 ### Tabella master_documents

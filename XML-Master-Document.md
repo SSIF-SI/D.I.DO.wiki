@@ -130,7 +130,7 @@ All'interno del singolo documento possono essere inseriti ulteriori input da ass
     ...
 </document>
 ````
-Hanno gli stessi attributi degli inputs di master document, ecceetto l'attriguto "from"
+A questi inputs è possibile assegnare gli stessi attributi degli inputs del Master Document, eccetto l'attributo "from".
 
 ## Firme
 

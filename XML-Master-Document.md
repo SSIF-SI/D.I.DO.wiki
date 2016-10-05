@@ -20,7 +20,7 @@ La prima riga del documento lo identifica come un documento XML e ne specifica l
 
  `<masterDocument name="acquisto">` ...  `</masterDocument>` 
 
-Definisce l'elemento di massimo livello che è masterDocument e il suo nome, che in questo esempio è acquisto. Il nome utilizzato da un indicazione sull'attività che si vuole modellare.
+Definisce l'elemento di massimo livello che è masterDocument e il suo nome, che in questo esempio è acquisto. Il nome utilizzato dà un'indicazione sull'attività che si vuole modellare.
 
 * `<inputs>`     
 *   `<input>Richiedente</input>`
@@ -35,7 +35,7 @@ Definisce una lista di input da associare al Master Document. Vengono utilizzati
 * 		`<type>nota di debito</type>`
 * 	`</types>`
 
-Definisce il nome di differenti tipi Master Document, nel caso che un unica attività esistano tipologie di documenti differenti.
+Definisce il nome di differenti tipi Master Document, nel caso che un'unica attività esistano tipologie di documenti differenti.
 
 # Struttura Master Document
 
@@ -54,8 +54,12 @@ _Attenzione: l'ordine d'inserimento dei documenti è importante per la definizio
 `<document name="proposta ordine" minOccur="1" maxOccur"1"/>`
 
 I documenti all'interno alla lista hanno diversi attributi.
-Gli attributi obbligatori:
+L'attributo obbligatorio è il nome:
+
 - name= il nome del documento necessario.
+
+Altri attributi sono facoltativi e definiscono le regole che il documento deve seguire:
+
 - minOccur= il numero minimo dei documenti necessari.
 opzionale:
 - maxOccur=  il numero massimo dei documenti accettati.

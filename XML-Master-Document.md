@@ -30,7 +30,7 @@ Definisce l'elemento di massimo livello che è `<masterDocument>`.
 
 ### "nome"
  
-Il nome del Masater Document (nell'esempio è acquisto). Questo attributo è obbligatorio e verrà utilizzato per il nome del file che verrà archiviato nel Repository FTP. 
+Il nome del Masater Document (nell'esempio è acquisto). Questo attributo è obbligatorio e verrà utilizzato come nome del file archiviato nel Repository FTP. 
 Il nome utilizzato dà un'indicazione sull'attività che si vuole modellare.
 
 ## Inputs associati

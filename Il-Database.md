@@ -4,7 +4,7 @@ DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabe
 
 ## Tabelle per le ricerche sui vari Master Document e loro componenti
 
-* **master_documents**
+* <h3>master_documents</h3>
     * _id_md_: l'id univoco del Master Document
     * _nome_: il nome del Master Document (= attributo "name" del nodo `<masterDocument>` del modello xml)
     * _type_: il tipo di Master Document (se definito tra i tipi del modello xml)
@@ -14,7 +14,7 @@ DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabe
 
 Nella tabella master_documents vegono mappate le cartelle del [Repository FTP](https://github.com/liparig/D.I.DO/wiki/Il-repository-FTP) contenenti i documenti che compongono il Master Document.
 
-* **master_documents_data**
+* <h3>master_documents_data</h3>
     * _id_: l'id della coppia chiave valore associata al Master Document
     * _id_md_: l'id univoco del Master Document
     * _key_: il nome della chiave associata al Master Document (valore del nodo `<input>` sotto il nodo `<masterDocument>` del modello xml) 
@@ -22,7 +22,7 @@ Nella tabella master_documents vegono mappate le cartelle del [Repository FTP](h
 
 Nella tabella master_documents_data vegono memorizzati tutti gli [inputs](https://github.com/liparig/D.I.DO/wiki/XML-Master-Document#inputs-associati) associati al Master Document.
 
-* **documents**
+* <h3>documents</h3>
     * _id_doc_: l'id univoco del documento componente
     * _id_md_: l'id univoco del Master Document
     * _nome_: il nome del documento componente (= attributo "name" del nodo `<document>` del modello xml)
@@ -31,7 +31,7 @@ Nella tabella master_documents_data vegono memorizzati tutti gli [inputs](https:
 
 Nella tabella documents vegono mappati i documenti pdf archiviati nel [Repository FTP](https://github.com/liparig/D.I.DO/wiki/Il-repository-FTP) che compongono il Master Document.
 
-* **documents_data**
+* <h3>documents_data</h3>
     * _id_docdata_: l'id della coppia chiave valore associata al documento componente
     * _id_doc_: l'id univoco del documento componente
     * _key_: il nome della chiave associata al documento componente (valore del nodo `<input>` sotto il nodo `<document>` del modello xml) 
@@ -41,25 +41,25 @@ Nella tabella documents_data vegono memorizzati tutti gli [inputs](https://githu
 
 ## Tabelle e viste per la gestione delle firme e dei firmatari
 
-* **fixed_signers**
+* <h3>fixed_signers</h3>
     * _id_fs_: l'id univoco del firmatario fisso
     * _sigla_: la sigla del ruolo del firmatario fisso ( = attributo "role" del nodo `<signature>` del modello xml)
     * _descrizione_: la descrizione del ruolo del firmatario fisso
     * _email_: l'indirizzo email isti del firmatario fisso
     * _pkey_: la chiave pubblica associata alla firma digitale
 
-* **variable_signers_roles**
+* <h3>variable_signers_roles</h3>
     * _id_vsr_: l'id univoco del ruolo del firmatario variabile
     * _sigla_: la sigla del ruolo del firmatario variabile ( = attributo "role" del nodo `<signature>` del modello xml)
     * _descrizione_: la descrizione del ruolo del firmatario variabile
 
-* **variable_signers**
+* <h3>**variable_signers</h3>
     * _id_vs_: l'id univoco del firmatario variabile, cioé definito in ogni Master Document
     * _id_vsr_: l'id univoco del ruolo del firmatario variabile
     * _email_: l'indirizzo email isti del firmatario variabile
     * _pkey_: la chiave pubblica associata alla firma digitale
 
-* **signers_view**
+* <h3>signers_view</h3>
     * _sigla_: la sigla del ruolo del firmatario (sia esso fisso o variabile)
     * _descrizione_: la descrizione del ruolo del firmatario
     * _email_: l'indirizzo email isti del firmatario

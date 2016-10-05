@@ -1,5 +1,3 @@
-# Java e PHP
-
 L'applicazione D.I.DO. per il controllo delle firme digitali di un documento PDF sfrutta un componente esterno scritto in Java, chiamato `SignatureManager`.
 
 `SignatureManager` prende in input la path del file pdf, lo analizza e restituisce, per ogni firma, i seguenti dettagli:

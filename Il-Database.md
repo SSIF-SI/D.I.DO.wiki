@@ -46,7 +46,7 @@ DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabe
     * _descrizione_: la descrizione del ruolo del firmatario variabile
 
 * **variable_signers**
-    * _id_vs_: l'id univoco del firmatario variabile, cioé definito in ogni documento master
+    * _id_vs_: l'id univoco del firmatario variabile, cioé definito in ogni Master Document
     * _id_vsr_: l'id univoco del ruolo del firmatario variabile
     * _email_: l'indirizzo email isti del firmatario variabile
     * _pkey_: la chiave pubblica associata alla firma digitale

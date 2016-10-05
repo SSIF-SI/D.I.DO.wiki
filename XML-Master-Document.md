@@ -111,10 +111,10 @@ L'attributo "onlyIfExist" richiede il documento se e solo se è già presente il
 
 L'attributo "onlyIfType" richiede il documento se e solo se il Master Document è del tipo specificato. Nota che il tipo deve essere stato già associato al Master Document nella sua definizione.
 
-### "md" ... "key"
-`<document md="provvedimento di utilizzo fondi" key="id_md" minOccur="0" maxOccur="1"/>`
+### "md" ... "linkTo"
+`<document md="provvedimento di utilizzo fondi" linkTo="id_md" minOccur="0" maxOccur="1"/>`
 
-L'attributo md="provvedimento di utilizzo fondi" indica che il documento appartiene ad un Master Document documento esterno e la "key" ("linkTo=") è la chiave a utilizzata per associarlo.
+L'attributo md="provvedimento di utilizzo fondi" indica che il documento appartiene ad un Master Document documento esterno e linkTo="id_md" è la chiave a utilizzata per associarlo.
 
 ## Inputs associati
 All'interno del singolo documento possono essere inseriti ulteriori input da associare al documento durante il caricamento. 

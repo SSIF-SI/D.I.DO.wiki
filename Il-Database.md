@@ -12,7 +12,7 @@ DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabe
     * _ftp_folder_: il path relativo della cartella contenente il Master Document salvata nel repository FTP
     * _closed_: un valore booleano che mi indica se il Master Document è completo e corretto oppure no
 
-Nella tabella master_documents vegono mappate le cartelle del Repository FTP contenenti i documenti che compongono il Master Document.
+Nella tabella master_documents vegono mappate le cartelle del [Repository FTP](https://github.com/liparig/D.I.DO/wiki/Il-repository-FTP) contenenti i documenti che compongono il Master Document.
 
 * **master_documents_data**
     * _id_: l'id della coppia chiave valore associata al Master Document
@@ -29,7 +29,7 @@ Nella tabella master_documents_data vegono memorizzati tutti gli [inputs](https:
     * _closed_: un valore booleano che mi indica se il documento è completo e firmato oppure no
     * _file_name_: il nome reale del file salvato nel repository FTP
 
-Nella tabella documents vegono mappati i documenti pdf archiviati nel Repository FTP che compongono il Master Document.
+Nella tabella documents vegono mappati i documenti pdf archiviati nel [Repository FTP](https://github.com/liparig/D.I.DO/wiki/Il-repository-FTP) che compongono il Master Document.
 
 * **documents_data**
     * _id_docdata_: l'id della coppia chiave valore associata al documento componente

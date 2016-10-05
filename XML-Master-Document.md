@@ -47,7 +47,7 @@ Definisce una lista di input da associare al Master Document. Vengono utilizzati
 
 * `"from"`: definisce la sorgente del valore di input. Se presente è accompagnata dai seguenti attributi;
     * `"key"`: definisce la chiave da cui leggere il valore dell'input;
-    * `"join`: definisce il carattere con cui legare i vari parametri di key, separati dal carattere pipe (|).<br/>
+    * `"join"`: definisce il carattere con cui legare i vari parametri di key, separati dal carattere pipe (|).<br/>
     Esempio: `<input from="xxxx" key="nome|cognome" join=" ">`
 * `"type"`: definisce il tipo del valore atteso;
 * `"mandatory"`: indica se l'input è obbligatorio oppure no;

@@ -10,7 +10,7 @@ La struttura delle cartelle, sottocartelle e files contenuti seguono un pattern 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](http://icons.veryicon.com/png/System/Pixelophilia/pdf.png) `nome-document_<id_doc>.pdf`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`...<br/>
 
-I folder di tipo `nome-masterDocument_<id_md>` e i files `nome-document_<id_doc>.pdf` avranno associato un record nel Database, rispettivamente nelle tabelle `master_documents` e `documents`.
+I folder di tipo `nome-masterDocument_<id_md>` e i files `nome-document_<id_doc>.pdf` avranno associato un record nel Database, rispettivamente nelle tabelle [`master_documents`](https://github.com/liparig/D.I.DO/wiki/Il-Database#master_documents) e [`documents`](https://github.com/liparig/D.I.DO/wiki/Il-Database#documents).
 
 Ad esempio, una missione di Febbraio 2016 sarà archiviata come segue:
 

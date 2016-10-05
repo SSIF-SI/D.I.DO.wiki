@@ -129,24 +129,36 @@ All'interno del singolo documento possono essere inseriti ulteriori input da ass
 </document>
 ````
 
-## signatures
+## Firme
 
 ```
 <document ....>
     ....
     <signatures>
         <signature role="TF" />
-        <signature role="DIR" />
+        <signature role="RL" mandatory="0"/>
+        <signature role="DIR" afterValidation="DIR,SAMM"/>
     </signatures>
 </document>
 ```
 
-Nel caso il documento necessiti di firme digitali possono essere definiti uno o più firmatari.
+Nel caso il documento necessiti di firme digitali possono essere definiti uno o più firmatari. 
 
-Ogni firma è associata ad un ruolo "role" e richiesta seguendo l'ordine indicato.
+_Attenzione: I controlli sulle firme, nel caso di documenti bloccanti, se negativi non permetteranno il procedere dell'attività._
+
+Le singole firme sono definite all'interso del nodo `<signatures>` e vengono lette TOP-DOWN. Il sistema si blocca alla prima firma obbligatoria mancante.
+
+## Attributi associati a `<signature>`
+
+### "role"
+L'attributo "role" definisce il ruolo del firmatario. Ogni firma è associata ad esso e richiesta seguendo l'ordine indicato.
 
 I ruoli possono essere fissi o variabili. I firmatari variabili vengono dati come input, richiesti per ruolo, alla creazione del Master Document. I firmatari fissi sono condivisi da tutti i master document.
 
 Il ruolo dei firmatari viene specificato utilizzando delle sigle definite nel sistema, nell'esempio: "TF" (titolare fondi), "DIR" (direttore). Questo permette al sistema di riuscire ha effettuare un controllo di coerenza tra le firme sul documento caricato e quelle presenti nel sistema, così da poter segnalare eventuali errori.
 
-_Attenzione: I controlli sulle firme, che nel caso di documenti bloccanti, se negativi non permetteranno il procedere dell'attività._
+### "afterValidation"
+Questo attributo indica al sistema che *prima* della firma è necessaria la validazione da parte di uno o più "ruoli", separati eventualmente da una virgola.
+
+### "mandatory"
+Le firme sono di default obbligatorie, tuttavia impostando il valore "mandatory" a 0 la firma diventa facoltativa.

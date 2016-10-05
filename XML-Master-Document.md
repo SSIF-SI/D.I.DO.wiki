@@ -114,7 +114,7 @@ L'attributo "onlyIfType" richiede il documento se e solo se il Master Document �
 ### "md" ... "linkTo"
 `<document md="provvedimento di utilizzo fondi" linkTo="id_md" minOccur="0" maxOccur="1"/>`
 
-L'attributo md="provvedimento di utilizzo fondi" indica che il documento appartiene ad un Master Document documento esterno e linkTo="id_md" è la chiave a utilizzata per associarlo.
+L'attributo "md" indica che il documento appartiene ad un Master Document documento esterno e "linkTo" è la chiave utilizzata per associarlo.
 
 ## Inputs associati
 All'interno del singolo documento possono essere inseriti ulteriori input da associare al documento durante il caricamento. 

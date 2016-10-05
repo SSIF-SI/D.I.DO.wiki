@@ -57,21 +57,21 @@ Ad esempio, una missione di Febbraio 2016 sarà archiviata come segue:
 <td>666</td>
 <td>12</td>
 <td>proposta ordine</td>
-<td>0</td>
+<td>1</td>
 <td>proposta_ordine_666.pdf</td>
 </tr>
 <tr>
 <td>692</td>
 <td>12</td>
 <td>richiesta di anticipo</td>
-<td>0</td>
+<td>1</td>
 <td>richiesta_di_anticipo_692.pdf</td>
 </tr>
 <tr>
 <td>701</td>
 <td>12</td>
 <td>autodichiarazione</td>
-<td>0</td>
+<td>1</td>
 <td>autodichiarazione_701.pdf</td>
 </tr>
 <tr><td colspan="5">...</td></tr>

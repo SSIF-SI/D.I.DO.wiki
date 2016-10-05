@@ -85,7 +85,7 @@ _Attenzione: l'ordine d'inserimento dei documenti è importante per la definizio
 ## Attributi associati
 
 ### "name" 
-Il nome del documento necessario; è l'unico attributo obbligatorio. 
+Il nome del documento necessario; è l'unico attributo obbligatorio, a meno della presenza dell'attributo "md". 
 
 ### "minOccur"
 Il numero minimo dei documenti necessari.

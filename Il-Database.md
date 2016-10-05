@@ -2,26 +2,26 @@
 
 DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabelle e viste.
 
-## Tabelle per le ricerche sui vari documenti master e loro componenti
+## Tabelle per le ricerche sui vari Master Document e loro componenti
 
 * **master_documents**
-    * _id_md_: l'id univoco del documento master
-    * _nome_: il nome del documento (= attributo "name" del nodo `<masterdocument>` del modello xml)
-    * _type_: il tipo di documento master (se definito tra i tipi del modello xml)
-    * _xml_: il modello xml (con path relativa) che mi definisce la struttura del documento master
-    * _ftp_folder_: il path relativo della cartella contenente il documento master salvata nel repository FTP
-    * _closed_: un valore booleano che mi indica se il documento master è completo e corretto oppure no
+    * _id_md_: l'id univoco del Master Document
+    * _nome_: il nome del Master Document (= attributo "name" del nodo `<masterDocument>` del modello xml)
+    * _type_: il tipo di Master Document (se definito tra i tipi del modello xml)
+    * _xml_: il modello xml (con path relativa) che mi definisce la struttura del Master Document
+    * _ftp_folder_: il path relativo della cartella contenente il Master Document salvata nel repository FTP
+    * _closed_: un valore booleano che mi indica se il Master Document è completo e corretto oppure no
 
 * **master_documents_data**
-    * _id_: l'id della coppia chiave valore associata al documento master
-    * _id_md_: l'id univoco del documento master
-    * _key_: il nome della chiave associata al documento master (valore del nodo `<input>` sotto il nodo `<masterdocument>` del modello xml) 
+    * _id_: l'id della coppia chiave valore associata al Master Document
+    * _id_md_: l'id univoco del Master Document
+    * _key_: il nome della chiave associata al Master Document (valore del nodo `<input>` sotto il nodo `<masterDocument>` del modello xml) 
     * _value_: il valore associato alla chiave
 
 * **documents**
     * _id_doc_: l'id univoco del documento componente
-    * _id_md_: l'id univoco del documento master
-    * _nome_: il nome del documento (= attributo "name" del nodo `<document>` del modello xml)
+    * _id_md_: l'id univoco del Master Document
+    * _nome_: il nome del documento componente (= attributo "name" del nodo `<document>` del modello xml)
     * _closed_: un valore booleano che mi indica se il documento è completo e firmato oppure no
     * _file_name_: il nome reale del file salvato nel repository FTP
 

@@ -1,6 +1,4 @@
-L'applicazione D.I.DO. per il controllo delle firme digitali di un documento PDF sfrutta una classe scritta in Java, chiamata `SignatureManager`.
-
-`SignatureManager` prende in input la path del file pdf, lo analizza e restituisce, per ogni firma, i seguenti dettagli:
+L'applicazione D.I.DO. per il controllo delle firme digitali di un documento PDF sfrutta una classe scritta in Java, chiamata `SignatureManager`, la quale estrare dal documento pdf le firme digitali e, per ogni firma, restituisce seguenti dettagli (esemplificati):
 
 ```
 [name] => Signature1
@@ -17,4 +15,4 @@ L'applicazione D.I.DO. per il controllo delle firme digitali di un documento PDF
 [publicKey] => 9a6a1f751a8e7eb785b470a024b694f40178789e74dffb6f65f...
 ```
 
-L'applicazione D.I.DO. attualmente estrae solo la `publicKey` per effettuare i controlli necessari, incrociandola con i dati presenti nel [database](https://github.com/liparig/D.I.DO/wiki/Il-Database)
+L'applicazione D.I.DO. attualmente sfrutta solo la `publicKey` per effettuare i controlli necessari, incrociandola con i dati presenti nel [database](https://github.com/liparig/D.I.DO/wiki/Il-Database)

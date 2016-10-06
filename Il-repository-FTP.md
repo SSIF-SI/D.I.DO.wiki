@@ -2,9 +2,9 @@ Tutti i documenti sono archiviati su un repository FTP esterno,
 
 La struttura delle cartelle, sottocartelle e files contenuti seguono un pattern ben definito e così schematizzabile:
 
-![](http://icons.veryicon.com/24/Folder/Folder%201/Folder%20Blank.png) `categoria-documento`<br/>
-`+-`![](http://icons.veryicon.com/24/Folder/Folder%201/Folder%20Blank.png) `anno-mese`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](http://icons.veryicon.com/24/Folder/Folder%201/Folder%20Blank.png) `nome-masterDocument_<id_md>`<br/>
+![](https://github.com/liparig/D.I.DO/blob/wiki-resource/folder.png) `categoria-documento`<br/>
+`+-`![](https://github.com/liparig/D.I.DO/blob/wiki-resource/folder.png) `anno-mese`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](https://github.com/liparig/D.I.DO/blob/wiki-resource/folder.png) `nome-masterDocument_<id_md>`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](http://icons.veryicon.com/png/System/Pixelophilia/pdf.png) `nome-document_<id_doc>.pdf`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](http://icons.veryicon.com/png/System/Pixelophilia/pdf.png) `nome-document_<id_doc>.pdf`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](http://icons.veryicon.com/png/System/Pixelophilia/pdf.png) `nome-document_<id_doc>.pdf`<br/>
@@ -14,9 +14,9 @@ I folder di tipo `nome-masterDocument_<id_md>` e i files `nome-document_<id_doc>
 
 Ad esempio, una missione di Febbraio 2016 sarà archiviata come segue:
 
-![](http://icons.veryicon.com/24/Folder/Folder%201/Folder%20Blank.png) `missioni`<br/>
-`+-`![](http://icons.veryicon.com/24/Folder/Folder%201/Folder%20Blank.png) `2016-02`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](http://icons.veryicon.com/24/Folder/Folder%201/Folder%20Blank.png) ```missione_12```<br/>
+![](https://github.com/liparig/D.I.DO/blob/wiki-resource/folder.png) `missioni`<br/>
+`+-`![](https://github.com/liparig/D.I.DO/blob/wiki-resource/folder.png) `2016-02`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](https://github.com/liparig/D.I.DO/blob/wiki-resource/folder.png) ```missione_12```<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](http://icons.veryicon.com/png/System/Pixelophilia/pdf.png) `proposta_ordine_666.pdf`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](http://icons.veryicon.com/png/System/Pixelophilia/pdf.png) `richiesta_di_anticipo_692.pdf`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`    +-`![](http://icons.veryicon.com/png/System/Pixelophilia/pdf.png) `autodichiarazione_701.pdf`<br/>

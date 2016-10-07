@@ -1,4 +1,4 @@
-L'applicazione D.I.DO. per il controllo delle firme digitali di un documento PDF sfrutta una classe scritta in Java, chiamata `SignatureManager`. La classe utilizza le librerie Open Source [iText](http://itextpdf.com/), grazie alle quali riesce ad estraree dal documento pdf le firme digitali e, per ogni firma, restituisce seguenti dettagli (esemplificati):
+L'applicazione D.I.DO. per il controllo delle firme digitali di un documento PDF sfrutta una classe scritta in Java, chiamata `SignatureManager`. La classe utilizza le librerie Open Source [iText](http://itextpdf.com/), grazie alle quali riesce a leggere le firme digitali del documento e, per ogni firma, restituisce seguenti dettagli (esemplificati):
 
 ```
 [name] => Signature1

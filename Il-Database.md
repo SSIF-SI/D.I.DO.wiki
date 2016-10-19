@@ -45,17 +45,17 @@ Nella tabella documents_data vegono memorizzati tutti gli [inputs](https://githu
     * _id_persona_: l'id univoco della persona firmataria
     * _pkey_: la chiave pubblica associata alla firma digitale
 
-* <h3>fixed_signers</h3>
-    * _id_fs_: l'id univoco del firmatario fisso
-    * _id_sr_: l'id univoco del ruolo del firmatario
-    * _id_persona_: l'id univoco della persona firmataria
-    * _id_delegato_: l'id univoco della persona delegata a firmare al posto del firmatario
-
 * <h3>signers_roles</h3>
     * _id_sr_: l'id univoco del ruolo del firmatario
     * _sigla_: la sigla del ruolo del firmatario ( = attributo "role" del nodo `<signature>` del modello xml)
     * _descrizione_: la descrizione del ruolo del firmatario
     * _fixed_role_: Indica se il ruolo è attribuibile ad un firmatario fisso o no
+
+* <h3>fixed_signers</h3>
+    * _id_fs_: l'id univoco del firmatario fisso
+    * _id_sr_: l'id univoco del ruolo del firmatario
+    * _id_persona_: l'id univoco della persona firmataria
+    * _id_delegato_: l'id univoco della persona delegata a firmare al posto del firmatario
 
 * <h3>variable_signers</h3>
     * _id_vs_: l'id univoco del firmatario variabile, cioé definito in ogni Master Document

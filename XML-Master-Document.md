@@ -33,6 +33,9 @@ Definisce l'elemento di massimo livello che è `<masterDocument>`.
 Il nome del Masater Document (nell'esempio è acquisto). Questo attributo è obbligatorio e verrà utilizzato come nome del file archiviato nel Repository FTP. 
 Il nome utilizzato dà un'indicazione sull'attività che si vuole modellare.
 
+### "owner"
+Il servizio proprietario del documento; serve per identificare i possibili utenti con ruolo gestore che possono modificare il documento.
+
 ## Inputs associati
 
 ```
@@ -89,9 +92,6 @@ _Attenzione: l'ordine d'inserimento dei documenti è importante per la definizio
 
 ### "name" 
 Il nome del documento necessario; è l'unico attributo obbligatorio, a meno della presenza dell'attributo "md". 
-
-### "owner"
-Il servizio proprietario del documento; serve per identificare i possibili utenti con ruolo gestore che possono modificare il documento.
 
 ### "minOccur"
 Il numero minimo dei documenti necessari.

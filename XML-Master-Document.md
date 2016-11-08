@@ -19,7 +19,7 @@ La prima riga del documento lo identifica come un documento XML e ne specifica l
 #  Definizione Master Document
 
 ```
-<masterDocument name="acquisto">
+<masterDocument name="acquisto" owner="SA">
 ...  
 </masterDocument>
 ```

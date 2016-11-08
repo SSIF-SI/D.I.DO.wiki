@@ -69,3 +69,14 @@ Nella tabella documents_data vegono memorizzati tutti gli [inputs](https://githu
     * _pkey_: la chiave pubblica associata alla firma digitale del firmatario
     * _id_delegato_: l'id univoco della persona delegata a firmare al posto del firmatario (se presente)
     * _pkey_delegato_: la chiave pubblica associata alla firma digitale del delegato (se presente)
+
+
+## Tabelle per la Gestione dei Ruoli
+
+* <h3>roles</h3>
+    * idRuolo: l'id univoco del ruolo
+    * ruolo: nome del ruolo
+
+* <h3>users_roles</h3>
+    * idPersona: l'id univoco dell'utente
+    * idRuolo: id del ruolo da associare all'utente

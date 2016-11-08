@@ -90,6 +90,9 @@ _Attenzione: l'ordine d'inserimento dei documenti è importante per la definizio
 ### "name" 
 Il nome del documento necessario; è l'unico attributo obbligatorio, a meno della presenza dell'attributo "md". 
 
+### "owner"
+Il servizio proprietario del documento; serve per identificare i possibili utenti con ruolo gestore che possono modificare il documento.
+
 ### "minOccur"
 Il numero minimo dei documenti necessari.
 

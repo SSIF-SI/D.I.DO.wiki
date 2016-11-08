@@ -142,6 +142,13 @@ All'interno del singolo documento possono essere inseriti ulteriori input da ass
 ````
 A questi inputs è possibile assegnare gli stessi attributi degli inputs del Master Document, eccetto l'attributo "from".
 
+## Inputs associati di default
+A prescindere dagli input definiti de ne sono alcuni che vengono assegnati di default ad ogni documento, non sono obbligatori, e sono i seguenti:
+
+* numero protocollo
+* data protocollo
+* hidden
+
 ## Firme
 
 ```

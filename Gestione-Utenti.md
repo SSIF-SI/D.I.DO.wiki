@@ -9,7 +9,7 @@ Gli attributi possono essere: statici quindi acquisiti dal XML di configurazione
 
 **Da XML:**
 * Autorizza il servizio proprietario dei documenti (owner).
-* Autorizzazioni in visualizzazione per altri servizi( visibile da, non visibile da), se assente è visibile da tutti i servizi.
+* Autorizzazioni in visualizzazione per altri servizi (visibile da, non visibile da), se assente è visibile da tutti i servizi.
 
 **Da input:**
 * Laboratorio

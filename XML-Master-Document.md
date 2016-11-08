@@ -145,9 +145,9 @@ A questi inputs è possibile assegnare gli stessi attributi degli inputs del Mas
 ## Inputs associati di default
 A prescindere dagli input definiti de ne sono alcuni che vengono assegnati di default ad ogni documento, non sono obbligatori, e sono i seguenti:
 
-* numero protocollo
-* data protocollo
-* hidden
+* _numero protocollo_: Il numero del protocollo;
+* _data protocollo_: la data del protocollo;
+* _hidden_: se presente, significa che il documento è nascosto per gli utenti che non hanno autorizzazioni di modifica e gestione del documento.
 
 ## Firme
 

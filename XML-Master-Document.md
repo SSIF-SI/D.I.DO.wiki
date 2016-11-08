@@ -30,11 +30,17 @@ Definisce l'elemento di massimo livello che è `<masterDocument>`.
 
 ### "nome"
  
-Il nome del Masater Document (nell'esempio è acquisto). Questo attributo è obbligatorio e verrà utilizzato come nome del file archiviato nel Repository FTP. 
+Il nome del Masater Document (nell'esempio è acquisto); questo attributo è obbligatorio e verrà utilizzato come nome del file archiviato nel Repository FTP. 
 Il nome utilizzato dà un'indicazione sull'attività che si vuole modellare.
 
 ### "owner"
-Il servizio proprietario del documento; serve per identificare i possibili utenti con ruolo gestore che possono modificare il documento.
+Il servizio proprietario del documento; questo attributo è obbligatorio e serve per identificare i possibili utenti con ruolo "gestore", afferenti al servizio indicato, che possono modificare il documento.
+
+### "hiddenFor"
+L'elenco dei servizi a cui è nascosto il Master Document in consultazione; gli utenti afferenti a tali servizi e aventi i ruoli "gestore" o "consultatore" non potranno comunque consultare il Master Document. es: hiddenFor="SAL,SAG"
+
+### "visibleFor"
+L'elenco dei servizi a cui è visibile il Master Document in consultazione; gli utenti afferenti a tali servizi e aventi i ruoli "gestore" o "consultatore" saranno gli unici a poter consultare ,insieme agli "amministratori" e gli "owner", il Master Document. es: visibleFor="SAL,SAG"
 
 ## Inputs associati
 

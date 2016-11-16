@@ -55,14 +55,12 @@ L'elenco dei servizi a cui è visibile il Master Document in consultazione; gli 
 ```
 
 Definisce una lista di input da associare al Master Document. Vengono utilizzati per discriminare i differenti master document che vengono creati. Possono avere i seguenti attributi: 
-
+* `"mandatory"`: gli inputs sono di default obbligatori, tuttavia se viene impostato il valore "mandatory" a 0 diventano facoltativi.
+* `"type"`: se presente, definisce il tipo del valore atteso; di default è "testo"
+* `"values"`: se presente, indica la sorgente dei valori attesi e selezionabili per il campo input;
 * `"from"`: definisce la sorgente del valore di input. Se presente è accompagnata dai seguenti attributi;
     * `"key"`: definisce la chiave da cui leggere il valore dell'input;
-    * `"join"`: definisce il carattere con cui legare i vari parametri di key, separati dal carattere pipe (|).<br/>
-    Esempio: `<input from="xxxx" key="nome|cognome" join=" ">`
-* `"type"`: definisce il tipo del valore atteso;
-* `"values"`: se presente, indica la sorgente dei valori attesi e selezionabili per il campo input;
-* `"mandatory"`: gli inputs sono di default obbligatori, tuttavia impostando il valore "mandatory" a 0 diventano facoltativi.
+    * `"transform"`: se presente, definisce la funzione di callback che trasforma il valore dell'input dato dalla chiave "key"
 
 ## Tipi di Master Document
 

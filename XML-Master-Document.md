@@ -61,6 +61,7 @@ Definisce una lista di input da associare al Master Document. Vengono utilizzati
 * `"from"`: definisce la sorgente del valore di input. Se presente è accompagnata dai seguenti attributi;
     * `"key"`: definisce la chiave da cui leggere il valore dell'input;
     * `"transform"`: se presente, definisce la funzione di callback che trasforma il valore dell'input dato dalla chiave "key"
+* `"shortview"`: se presente, indica che questo attributo fa parte delle informazioni minime da visualizzare in caso di un elenco 
 
 ## Tipi di Master Document
 

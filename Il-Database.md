@@ -15,7 +15,7 @@ DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabe
 Nella tabella master_documents vegono mappate le cartelle del [Repository FTP](https://github.com/liparig/D.I.DO/wiki/Il-repository-FTP) contenenti i documenti che compongono il Master Document.
 
 * <h3>master_documents_data</h3>
-    * _id_: l'id della coppia chiave valore associata al Master Document
+    * _id_masterdata_: l'id della coppia chiave valore associata al Master Document
     * _id_md_: l'id univoco del Master Document
     * _key_: il nome della chiave associata al Master Document (valore del nodo `<input>` sotto il nodo `<masterDocument>` del modello xml) 
     * _value_: il valore associato alla chiave
@@ -63,13 +63,14 @@ Nella tabella documents_data vegono memorizzati tutti gli [inputs](https://githu
     * _id_persona_: l'id univoco della persona firmataria
 
 * <h3>signers_view</h3>
-    * _sigla_: la sigla del ruolo del firmatario (sia esso fisso o variabile)
+    * _id_item_: id del firmatario (sia esso fisso o variabile)
     * _descrizione_: la descrizione del ruolo del firmatario
+    * _sigla_: la sigla del ruolo del firmatario (sia esso fisso o variabile)
     * _id_persona_: l'id univoco della persona firmataria
     * _pkey_: la chiave pubblica associata alla firma digitale del firmatario
     * _id_delegato_: l'id univoco della persona delegata a firmare al posto del firmatario (se presente)
     * _pkey_delegato_: la chiave pubblica associata alla firma digitale del delegato (se presente)
-
+    * _fixed_role_: intero che indica la tipologia di firma: 1 firmatario fisso, 0 firmatario variabile.
 
 ## Tabelle per la Gestione dei Ruoli
 
@@ -80,3 +81,8 @@ Nella tabella documents_data vegono memorizzati tutti gli [inputs](https://githu
 * <h3>users_roles</h3>
     * idPersona: l'id univoco dell'utente
     * idRuolo: id del ruolo da associare all'utente
+
+* <h3>users_roles_view</h3>
+    * _idpersona_:  l'id univoco della persona alla quale è riferito il ruolo.
+    * _ruolo_: il tipo di ruolo autorizzativo associato alla persona
+    * _id_ruolo_: l'id univoco del ruolo

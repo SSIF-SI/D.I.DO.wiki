@@ -28,6 +28,7 @@ Nella tabella master_documents_data vegono memorizzati tutti gli [inputs](https:
     * _nome_: il nome del documento componente (= attributo "name" del nodo `<document>` del modello xml)
     * _closed_: un valore booleano che mi indica se il documento è completo e firmato oppure no
     * _file_name_: il nome reale del file salvato nel repository FTP
+    * _imported_file_name_: se presente, indica il file contenente i dati del documento importato
 
 Nella tabella documents vegono mappati i documenti pdf archiviati nel [Repository FTP](https://github.com/liparig/D.I.DO/wiki/Il-repository-FTP) che compongono il Master Document.
 

@@ -28,7 +28,7 @@ Definisce l'elemento di massimo livello che è `<masterDocument>`.
 
 ## Attributi associati 
 
-### "nome"
+### "name"
  
 Il nome del Masater Document (nell'esempio è acquisto); questo attributo è obbligatorio e verrà utilizzato come nome del file archiviato nel Repository FTP. 
 Il nome utilizzato dà un'indicazione sull'attività che si vuole modellare.
@@ -41,6 +41,9 @@ L'elenco dei servizi a cui è nascosto il Master Document in consultazione; gli 
 
 ### "visibleFor"
 L'elenco dei servizi a cui è visibile il Master Document in consultazione; gli utenti afferenti a tali servizi e aventi i ruoli "gestore" o "consultatore" saranno gli unici a poter consultare ,insieme agli "amministratori" e gli "owner", il Master Document. es: visibleFor="SAL,SAG"
+
+### "from"
+Se presente, definisce la sorgente da cui importare il documento.
 
 ## Inputs associati
 
@@ -58,9 +61,8 @@ Definisce una lista di input da associare al Master Document. Vengono utilizzati
 * `"mandatory"`: gli inputs sono di default obbligatori, tuttavia se viene impostato il valore "mandatory" a 0 diventano facoltativi.
 * `"type"`: se presente, definisce il tipo del valore atteso; di default è "testo"
 * `"values"`: se presente, indica la sorgente dei valori attesi e selezionabili per il campo input;
-* `"from"`: definisce la sorgente del valore di input. Se presente è accompagnata dai seguenti attributi;
-    * `"key"`: definisce la chiave da cui leggere il valore dell'input;
-    * `"transform"`: se presente, definisce la funzione di callback che trasforma il valore dell'input dato dalla chiave "key"
+* `"key"`: viene letta solo se presente l'attributo "from" del Master Document: definisce la chiave da cui leggere il valore dell'input;
+* `"transform"`: se presente, definisce la funzione di callback che trasforma il valore dell'input dato dalla chiave "key"
 * `"shortview"`: se presente, indica che questo attributo fa parte delle informazioni minime da visualizzare in caso di un elenco 
 
 ## Tipi di Master Document

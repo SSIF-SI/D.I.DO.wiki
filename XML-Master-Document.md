@@ -188,21 +188,21 @@ Le firme sono di default obbligatorie, tuttavia impostando il valore "mandatory"
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 
-<masterDocument name="missione">
+<masterDocument name="missione" from="geco" owener="SA">
 	<types>
 		<type>con anticipo</type>
 		<type>senza anticipo</type>
 	</types>
 	<inputs>
-		<input from="geco" key="id_missione">Id Missione</input>
-		<input from="geco" key="nome|cognome" join=" ">Dipendente</input>
-		<input from="geco" key="cf" type="hidden">cf</input>
-		<input from="geco" key="data_inizio">Data inizio missione</input>
-		<input from="geco" key="localita">Località</input>
+		<input key="id_missione">Id Missione</input>
+		<input key="nome|cognome" join=" ">Dipendente</input>
+		<input key="cf" type="hidden">cf</input>
+		<input key="data_inizio">Data inizio missione</input>
+		<input key="localita">Località</input>
 		<input>Descrittivo GAE</input>
-		<input from="geco" key="laboratorio">Laboratorio</input>
-		<input from="geco" key="tipo_trattamento">Tipo trattamento</input>
-		<input from="geco" key="cup">CUP</input>
+		<input key="laboratorio">Laboratorio</input>
+		<input key="tipo_trattamento">Tipo trattamento</input>
+		<input key="cup">CUP</input>
 		<input type="hidden">tipo</input>
 		<input>titolare dei fondi</input>
 		<input>responsabile di laboratorio</input>

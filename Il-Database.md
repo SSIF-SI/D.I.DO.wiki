@@ -22,6 +22,13 @@ Nella tabella master_documents vegono mappate le cartelle del [Repository FTP](h
 
 Nella tabella master_documents_data vegono memorizzati tutti gli [inputs](https://github.com/liparig/D.I.DO/wiki/XML-Master-Document#inputs-associati) associati al Master Document.
 
+* <h3>master_document_links</h3>
+    * _id_link_: l'id del link al master document esterno
+    * _id_md_father_: l'id del master document padre
+    * _id_md_child_: l'id del master document linkato
+
+Un master document al suo interno potrebbe "contenere" altri master document al posto di documenti normali. Nella tabella master_document_links vegono memorizzati tutti i collegamenti frea un master document "padre" e i master document ad esso collegati.
+
 * <h3>documents</h3>
     * _id_doc_: l'id univoco del documento componente
     * _id_md_: l'id univoco del Master Document

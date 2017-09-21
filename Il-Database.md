@@ -5,12 +5,10 @@ DidoDB è un database con engine Postgres, organizzato in diversi gruppi di tabe
 ## Tabelle per le ricerche sui vari Master Document e loro componenti
 
 * <h3>master_documents</h3>
+
     * _id_md_: l'id univoco del Master Document
-
     * _nome_: il nome del Master Document (= attributo "name" del nodo `<masterDocument>` del modello xml)
-
     * _type_: il tipo di Master Document (se definito tra i tipi del modello xml)
-
     * _xml_: il modello xml (con path relativa) che mi definisce la struttura del Master Document
     * _ftp_folder_: il path relativo della cartella contenente il Master Document salvata nel repository FTP
     * _closed_: un valore booleano che mi indica se il Master Document è completo e corretto oppure no

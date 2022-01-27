@@ -1,7 +1,7 @@
 ![](https://raw.githubusercontent.com/liparig/D.I.DO/Logo/LOGO%20DIDO%20fede.png)
 
 # Cosa è 
-D.I.DO. è un'applicazione web che permette di creare, gestire e archiviare tutta la documentazione dell'ISTI. L'applicazione accessibile, tramite un browser, all'indirizzo `<indirizzo>`. 
+D.I.DO. è un'applicazione web che permette di creare, gestire e archiviare tutta la documentazione dell'ISTI. L'applicazione accessibile, tramite un browser, all'indirizzo `http://servsup.isti.cnr.it:8080/dido-php-test/`. 
 
 # Alcuni dati tecnici
 Il server su cui risiede l'applicazione è una macchina virtuale Debian (versione 7.11) con web server Apache Tomcat (versione 7.0.28.0) 
